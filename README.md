@@ -1,4 +1,4 @@
-# FVD.Patterns.API.Demo
+# FVD.Patterns.API.Client
 
 A minimal, dependency-free example of consuming the **FVD Patterns API** from a web page.
 
